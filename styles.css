@@ -1,0 +1,144 @@
+/* Базові стилі */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #cfd8dc;
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    transition: background-color 0.3s, color 0.3s; /* Для плавної зміни теми */
+}
+
+/* Клас для нічного режиму (Пункт 4 лаби) */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #f1f1f1;
+}
+
+body.dark-mode .resume-wrapper {
+    background-color: #2d2d2d;
+    color: #f1f1f1;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+}
+
+body.dark-mode .main-content header h1 {
+    color: #ffffff;
+}
+
+body.dark-mode .skills-grid li {
+    background: #3d3d3d;
+    color: #eee;
+}
+
+.resume-wrapper {
+    display: flex;
+    width: 900px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    min-height: 1000px;
+}
+
+/* Ліва частина */
+.sidebar {
+    width: 30%;
+    background-color: #2c3e50;
+    color: white;
+    padding: 30px;
+}
+
+.circle-img {
+    width: 150px;
+    height: 150px;
+    background-color: #ecf0f1;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    border: 4px solid #e74c3c;
+}
+
+.side-section h3 {
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 16px;
+    color: #e74c3c;
+}
+
+/* Права частина */
+.main-content {
+    width: 70%;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+    color: #2c3e50;
+}
+
+.job-title {
+    color: #e74c3c;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+h2 {
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+/* Таблиці та списки */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+.skills-grid li {
+    background: #f9f9f9;
+    padding: 10px;
+    border-left: 4px solid #e74c3c;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+/* Стилі для модального вікна (Пункт 3 лаби) */
+#modal-form {
+    display: none; /* Ховаємо за замовчуванням */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+}

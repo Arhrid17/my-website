@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме | Ігор Малейко</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="resume-wrapper">
+        <aside class="sidebar">
+            <div class="circle-img"></div> <section class="side-section">
+                <h3>Контакти</h3>
+                <p><strong>Email:</strong><br>ihor.maleiko.kb.2024@lpnu.ua</p>
+                <p><strong>Локація:</strong><br>Львів, Україна</p>
+            </section>
+
+            <section class="side-section">
+                <h3>Мови</h3>
+                <ul class="simple-list">
+                    <li>Українська — Рідна</li>
+                    <li>Англійська — B1/B2</li>
+                </ul>
+            </section>
+
+            <section class="side-section">
+                <h3>Хобі</h3>
+                <p>Електрогітара (thrash metal), лінгвістика, історія музики.</p>
+            </section>
+        </aside>
+
+        <main class="main-content">
+            <header>
+    <h1>Ігор Малейко</h1>
+    <p class="job-title">Junior Fullstack Developer / Студент Кібербезпеки</p>
+    <button id="theme-toggle" class="btn-theme">Змінити тему</button>
+</header>
+
+            <section class="content-section">
+                <h2>Про себе</h2>
+                <p>
+                    Я студент, який активно вивчає сучасні технології веб-розробки. 
+                    Маю досвід роботи з PHP (MySQLi), вивчаю Flutter для мобільної розробки та Python для аналізу даних. 
+                    Цікавлюся системним адмініструванням та архітектурою баз даних.
+                </p>
+            </section>
+
+            <section class="content-section">
+                <h2>Досвід роботи</h2>
+                <div class="item">
+                    <div class="item-header">
+                        <strong>Розробник реєстраційної системи</strong>
+                        <span class="date">2025 — 2026</span>
+                    </div>
+                    <p>Розробка алгоритму валідації логінів на PHP та робота з підготовленими запитами MySQLi.</p>
+                </div>
+                <div class="item">
+                    <div class="item-header">
+                        <strong>Night Shift Management</strong>
+                        <span class="date">2024 — Тепер</span>
+                    </div>
+                    <p>Робота у нічні зміни: тайм-менеджмент та висока відповідальність.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+    <h2>Відгуки роботодавців (Dynamic)</h2>
+    <div id="comments-container">
+        <p>Завантаження відгуків...</p>
+    </div>
+</section>
+
+            <section class="content-section">
+                <h2>Освіта</h2>
+                <table>
+                    <tr>
+                        <th>Заклад</th>
+                        <th>Спеціальність</th>
+                        <th>Період</th>
+                    </tr>
+                    <tr>
+                        <td>Львівська Політехніка</td>
+                        <td>Кібербезпека ІКТА</td>
+                        <td>2024 — 2028</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="content-section">
+                <h2>Технічні навички</h2>
+                <ul class="skills-grid">
+                    <li><strong>Програмування:</strong> PHP, Python, Dart, HTML5</li>
+                    <li><strong>Інструменти:</strong> Git, Android Studio, MySQL</li>
+                    <li><strong>Середовища:</strong> VS Code, Linux, Windows</li>
+                </ul>
+            </section>
+
+            <section class="content-section">
+        <h2>Відгуки роботодавців</h2>
+        <div id="comments-container" style="font-style: italic; color: #555;">
+            Завантаження відгуків із сервера...
+        </div>
+    </section>
+
+    <footer id="system-info" style="margin-top: 30px; padding: 15px; border-top: 1px solid #444; font-size: 0.85em; color: #666;">
+        Інформація про ОС та браузер: завантаження...
+    </footer>
+        </main>
+    </div>
+    <div id="modal-form" style="display:none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 25px; border-radius: 10px; width: 90%; max-width: 400px; color: black;">
+            <h3 style="margin-top: 0;">Зворотній зв'язок</h3>
+            <form action="https://formspree.io/f/xykoqyek" method="POST" style="display: flex; flex-direction: column; gap: 12px;">
+                <input type="text" name="name" placeholder="Ваше ім'я" required style="padding: 8px;">
+                <input type="email" name="email" placeholder="Ваш Email" required style="padding: 8px;">
+                <input type="tel" name="phone" placeholder="Номер телефону" required style="padding: 8px;">
+                <textarea name="message" placeholder="Ваш коментар" rows="4" style="padding: 8px;"></textarea>
+                <button type="submit" style="background: #222; color: white; padding: 10px; border: none; cursor: pointer;">Відправити</button>
+                <button type="button" id="close-modal" style="background: none; border: none; color: #666; text-decoration: underline; cursor: pointer;">Закрити</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
